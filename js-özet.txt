@@ -1,0 +1,138 @@
+JAVASCRİPT
+
+Javascript kodları <script> …. </script> etiketli içine yazılır.
+
+DEĞİŞKENLER
+
+Var —> variable (eski kullanımdır)  ! Aynı değişken ismi kullanılabilir.Kendini günceller. 
+Var x=5;
+Var y=6;
+Var z=x+y;
+
+
+Let—> sadece bulunduğu parantezde geçerli.
+Let sayi=10;
+Let isim=‘sude’, yaş=19;
+alert(sayi);  // çıktısı 10           ==> alert=uyarı
+
+Const—> sabit(değişmeyen)
+	const person{
+	firstName=”John”,
+	lastName=“Doe”
+	};
+
+	alert(person.(firstName));
+
+
+OPERATÖRLER
+
++=    ,  —=    ,  &&.   vs
+
+
+SWITCH CASE
+
+	switch(seçim)
+	{
+	case 1:
+		//kodlar;
+	break;
+	case 2:
+		//kodlar;
+	break;
+	default:
+	}
+
+
+FOR DÖNGÜSÜ
+
+
+for(var i=0; i<5; i++)
+{
+Console.log(i);
+}
+
+
+WHILE DÖNGÜSÜ
+
+
+var i=0;
+while(i<5)
+{
+Console.log(i);
+}
+i++;
+
+
+DO WHILE DÖNGÜSÜ     !en az bir kere çalışır
+
+var i=1;
+do
+{
+//kodlar;
+i++;
+}
+while(i>1);
+
+
+BREAK / CONTINUE
+
+for( var i=0; i<5; i++)             ==>çıktısı 0,1,2,4,5
+{
+	if( i==3)
+	{
+	continue;
+	}
+Console.log(i);
+}
+
+
+
+for( var i=0; i<5; i++)             ==>çıktısı 0,1,2
+{
+	if( i==3)
+	{
+	break;
+	}
+Console.log(i);
+}
+
+
+
+FOR IN 
+
+Var film ={ isim:”the night agent” seasons=3}
+Var x;
+For(x in film)
+{
+	console.log(film[x]);
+}
+
+
+DİZİLER 
+
+Var personel= { isim=‘sude’};
+personel.isim;
+
+Var dizi=[“sude” ,26 ];
+dizi[ 0 ];
+
+Eleman eklemek için  ==> var içecek=[  ];
+					      içecek.push(“su”);
+
+Uzunluğunu bulmak için   ==>for(var i=0; i<içecek.length; i++)
+							{			
+							Console.log(içecek[ i ]);
+							}
+
+
+
+
+
+
+
+
+
+
+
+
+
